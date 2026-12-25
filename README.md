@@ -1,3 +1,20 @@
+> [!IMPORTANT]
+> **Archived / Migrated to Monorepo**: This repository has been migrated into [`syswonder/robonix`](https://github.com/syswonder/robonix/tree/dev) (`dev` branch) and is frozen for archival. All future development, bug fixes, and issues are tracked in the monorepo.
+>
+> - **New location**: [`robots/jaka-mini-o6/`](https://github.com/syswonder/robonix/tree/dev/robots/jaka-mini-o6/)
+> - **Merged PR(s)**: [#477](https://github.com/syswonder/robonix/pull/477) (`26b8ea6e78`, robot migration), [#489](https://github.com/syswonder/robonix/pull/489) (`a7567d4c94`, Robonix Hub meshes URL)
+> - **Last standalone version**: `main` @ `4d530ca33c`
+>
+> **How to switch**:
+> ```bash
+> git clone -b dev https://github.com/syswonder/robonix.git
+> cd robonix
+> export ROBONIX_SOURCE_PATH="$(pwd -P)"
+> # Download URDF meshes from Robonix Hub
+> bash "robots/jaka-mini-o6/scripts/fetch_meshes.sh"
+> rbnx build -f "$ROBONIX_SOURCE_PATH/robots/jaka-mini-o6/robonix_manifest.yaml"
+> ```
+
 # robot-jaka-mini_with_linker_hand_o6 — JAKA Mini + LinkerHand O6 deployment
 
 Robonix deployment for the fixed-base **JAKA Mini** 6-DOF arm with a
